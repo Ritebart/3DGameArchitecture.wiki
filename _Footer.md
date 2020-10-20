@@ -2,6 +2,7 @@
        
   **main()**
 
+      Renderer* renderer = new Renderer();
       std::vector<RenderableObject> renderobject;
       renderobject.push_back(*cube);
       renderobject.push_back(*human);
