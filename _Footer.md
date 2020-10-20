@@ -28,6 +28,14 @@
       시킨다고 하면 문제 없으므로 Object의 하위 클래스들의 Clean()의 역할은 데이터 정리만 하게 하고, 소멸자들은 따로 소멸자를 호출하는 클래스를 만들어 할당하는 것이
       좋으나 아직은 소멸하는 부분을 만들지 않았으므로 따로 만들지 않음.
 
+**NonRenderableObject 클래스**
+      
+      클래스만 존재할 뿐 아무런 코드도 적혀있지 않았었으나 화면에 그려지기 위한 함수를 제외한 함수들을 추가함
+       virtual ~NonRenderableObject()
+       virtual void SetMVP(glm::mat4 m, glm::mat4 v, glm::mat4 p) override;
+       virtual glm::mat4 GetMVP() override;
+       virtual void Clean() override;
+
  **모든 클래스**
       
       헤더 파일에서 인라인 정의를 했던 함수들 중 cpp파일이 필요없는 Object 클래스의 함수들을 제외한 나머지 모든 클래스의 함수들을 cpp에서 정의함.
