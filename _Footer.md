@@ -42,4 +42,10 @@
 
 # 2. *7주차 과제에서 중간과제 진행으로 바뀐 사항*
 
-이건
+"Rederer 클래스"
+
+     void Renderer::KeyboardInput(GLFWwindow* window)
+     Renderer::MouseInput(GLFWwindow* window, double xposition, double yposition)
+     ㄹㄹ
+     의 키보드 입력, 마우스 회전 입력, 마우스 줌 입력을 받아 구성된 화면을 360도 회전하며 앞 뒤로 움직이며 줌 인과 줌 아웃을 할 수 있게 만들었으며
+     내부의 코드는 인터넷에서 획득한 정보를 토대로 제작함.
