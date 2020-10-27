@@ -53,6 +53,9 @@
      또한 SettingCamera()를 만들어 함수 내부에서 유니티에 Play버튼에 해당하게 만든 P를 누르면 MainCamera의 시점으로, 
      그것이 아닌 경우엔 일반적으로 원하는 방향으로 카메라 돌릴 수 있게 Renderer의 멤버변수값인 SettingCameraZoom값과 SettingCameraMove값을 갱신한다.
 
+     왼쪽 shift 키를 누르면 마우스 커서가 나타나면서 화면은 멈추고 다른 작업을 할 수 있으며
+     왼쪽 control 키를 누르면 마우스 커서가 다시 화면에 가둬지면서 화면을 움직일 수 있게 됨.
+
 **"NonRenderableObject 클래스"**
 
      NonRenderableObject 클래스를 상속받는 오브젝트들은 위치값을 가질 필요는 있지만 화면에 그릴 필요는 없으므로 MVP와 관련된 값만 Set, Get 함수를 만들어 놓음.
