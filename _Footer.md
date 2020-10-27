@@ -42,14 +42,14 @@
 
 # 2. *7주차 과제에서 중간과제 진행으로 바뀐 사항*
 
-**"Rederer 클래스"**
+**"Rederer 클래스"** [키 입력에 대한 자료를 참고한 곳](https://heinleinsgame.tistory.com/12)
 
      Render()의 do ~ while문 안에서
      void Renderer::KeyboardInput(GLFWwindow* window)
      Renderer::MouseInput(GLFWwindow* window, double xposition, double yposition)
      의 키보드 입력, 마우스 회전 입력을 받아 구성된 화면을 회전하며 앞 뒤로 움직이며 줌 인과 줌 아웃을 할 수 있게 만들었으며
      키보드 입력은 WASD, 마우스 회전은 윈도우에 가둔 마우스 커서를 토대로 움직이며, 줌 인은 C, 줌 아웃은 V로 설정되어 있다.
-     내부의 코드는 인터넷에서 획득한 정보를 토대로 제작함. [해당 링크](https://heinleinsgame.tistory.com/12)
+     내부의 코드는 인터넷에서 획득한 정보를 토대로 제작함. 
      또한 SettingCamera()를 만들어 함수 내부에서 유니티에 Play버튼에 해당하게 만든 P를 누르면 MainCamera의 시점으로, 
      그것이 아닌 경우엔 일반적으로 원하는 방향으로 카메라 돌릴 수 있게 Renderer의 멤버변수값인 SettingCameraZoom값과 SettingCameraMove값을 갱신한다.
 
