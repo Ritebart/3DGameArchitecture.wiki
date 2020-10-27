@@ -53,6 +53,8 @@
      또한 SettingCamera()를 만들어 함수 내부에서 유니티에 Play버튼에 해당하게 만든 P를 누르면 MainCamera의 시점으로, 
      그것이 아닌 경우엔 일반적으로 원하는 방향으로 카메라 돌릴 수 있게 Renderer의 멤버변수값인 SettingCameraZoom값과 SettingCameraMove값을 갱신한다.
 
+     AddUpdate(IUpdater& update)를 통해 해당하는 객체들을 main()에서 집어넣어 놓으면 Update() 함수에서 넣었던 객체들의 Update()를 모두 호출함.
+
 **"NonRenderableObject 클래스"**
 
      NonRenderableObject 클래스를 상속받는 오브젝트들은 위치값을 가질 필요는 있지만 화면에 그릴 필요는 없으므로 MVP와 관련된 값만 Set, Get 함수를 만들어 놓음.
@@ -71,3 +73,8 @@
      P에서 손을 떼면 원래의 카메라 움직임으로 되돌아감.
      이러한 카메라는 renderer의 map타입인 nonrenderableObject에 값을 집어넣었던 Camera객체를 
      AddNonrenderObject(std::string name, NonRenderableObject& nonrenderableobject); 에 이름과 넣음으로써 사용가능하다.
+
+""모든 클래스""
+
+     Get 함수들에 const를 넣어줘서 정리함.
+     IUpdater를 상속받는 클래스들의 Update()의 실행 부분을 Render()에서 Render 클래스의 Update() 실행을 통해 일괄 실행하도록 함.
