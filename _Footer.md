@@ -42,7 +42,7 @@
 
 # 2. *7주차 과제에서 중간과제 진행으로 바뀐 사항*
 
-"Rederer 클래스"
+**"Rederer 클래스"**
 
      void Renderer::KeyboardInput(GLFWwindow* window)
      Renderer::MouseInput(GLFWwindow* window, double xposition, double yposition)
@@ -51,12 +51,12 @@
      키보드 입력은 WASD, 마우스 회전은 윈도우에 가둔 마우스 커서를 토대로, 줌 인은 C, 줌 아웃은 V로 설정되어 있다.
      내부의 코드는 인터넷에서 획득한 정보를 토대로 제작함.
 
-"IUpdater 클래스"
+**"IUpdater 클래스"**
      
      Update() 함수를 가지며 DeltaTime 변수를 통해 IUpdater 클래스를 상속받은 클래스에선 프레임당 실행 시간을 동일하게 맞출 수 있음 이는 RenDeltatime() 함수를
      재정의 하고 호출함으로써 사용이 가능하게 만듬.
     
-"Camera 클래스(추가된 클래스)"
+**"Camera 클래스(추가된 클래스)"**
 
      다른 엔진에서 카메라를 추가하면 생기는 그 카메라를 작동시키는 역할을 하는 클래스
      NonRenderableObject, IUpdater 클래스를 상속받으며 예상되는 역할은 유니티 처럼 게임 제작에 사용할 때 둘러보는 카메라가 아닌 하이어라키에 넣어 게임 시작 시
