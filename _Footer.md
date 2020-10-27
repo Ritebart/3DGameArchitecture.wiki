@@ -74,7 +74,7 @@
      이러한 카메라는 renderer의 map타입인 nonrenderableObject에 값을 집어넣었던 Camera객체를 
      AddNonrenderObject(std::string name, NonRenderableObject& nonrenderableobject); 에 이름과 넣음으로써 사용가능하다.
 
-""모든 클래스""
+**"모든 클래스"**
 
      Get 함수들에 const를 넣어줘서 정리함.
      IUpdater를 상속받는 클래스들의 Update()의 실행 부분을 Render()에서 Render 클래스의 Update() 실행을 통해 일괄 실행하도록 함.
