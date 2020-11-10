@@ -1,1 +1,1 @@
-Welcome to the 3DGameArchitecture wiki!
+### [1. 6->7주차 과제 진행사항]
