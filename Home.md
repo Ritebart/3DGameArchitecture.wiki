@@ -1,5 +1,5 @@
 ### [1. 6->7주차 과제 진행사항](https://github.com/Ritebart/3DGameArchitecture/wiki/6~7%EC%A3%BC%EC%B0%A8-%EA%B3%BC%EC%A0%9C-%EC%A7%84%ED%96%89%EC%82%AC%ED%95%AD)
 
-### [1. 중간 과제 진행사항](https://github.com/Ritebart/3DGameArchitecture/wiki/7.5-%EC%A4%91%EA%B0%84-%EA%B3%A0%EC%82%AC-%EC%A7%84%ED%96%89-%EC%82%AC%ED%95%AD)
+### [2. 중간 과제 진행사항](https://github.com/Ritebart/3DGameArchitecture/wiki/7.5-%EC%A4%91%EA%B0%84-%EA%B3%A0%EC%82%AC-%EC%A7%84%ED%96%89-%EC%82%AC%ED%95%AD)
 
-### [1. 8주차 과제 진행사항](https://github.com/Ritebart/3DGameArchitecture/wiki/8%EC%A3%BC%EC%B0%A8-%EC%A7%84%ED%96%89-%EC%82%AC%ED%95%AD)
+### [3. 8주차 과제 진행사항](https://github.com/Ritebart/3DGameArchitecture/wiki/8%EC%A3%BC%EC%B0%A8-%EC%A7%84%ED%96%89-%EC%82%AC%ED%95%AD)
