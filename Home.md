@@ -1,1 +1,1 @@
-### [1. 6->7주차 과제 진행사항]
+### [1. 6->7주차 과제 진행사항](https://github.com/Ritebart/3DGameArchitecture/wiki/6~7%EC%A3%BC%EC%B0%A8-%EA%B3%BC%EC%A0%9C-%EC%A7%84%ED%96%89%EC%82%AC%ED%95%AD)
